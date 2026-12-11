@@ -1,0 +1,6 @@
+{
+  "name": "OndaFM",
+  "description": "Web radio studio per ascoltare in diretta tutte le stazioni italiane, USA, Canada, Country e internazionali con registrazione audio in tempo reale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
